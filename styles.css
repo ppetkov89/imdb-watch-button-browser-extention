@@ -1,0 +1,59 @@
+.playimdb-title-with-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.playimdb-watch-button-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+
+.playimdb-watch-button-row--fallback {
+  box-sizing: border-box;
+  padding: 16px 24px 0;
+}
+
+.playimdb-watch-button {
+  appearance: none;
+  background: #f5c518;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 999px;
+  box-shadow: none;
+  box-sizing: border-box;
+  color: #000;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  height: 34px;
+  width: 34px;
+  margin-left: 2px;
+  padding: 0;
+  letter-spacing: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.playimdb-watch-button:hover {
+  background: #ddb10f;
+  color: #000;
+  text-decoration: none;
+}
+
+.playimdb-watch-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.playimdb-watch-button__icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
